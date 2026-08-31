@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorium Virtual: Simulator Perubahan Zat",
+  "description": "Aplikasi web edukasi interaktif simulator perubahan fisika dan kimia untuk siswa SMK/SMA kelas X IPAS dengan eksperimen virtual, gamifikasi, kuis 30 soal, dan jurnal laboratorium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
